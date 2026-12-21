@@ -1,0 +1,6 @@
+{
+  "name": "Food Delivery Tracker — Level 19 Global Error Handlers",
+  "description": "Production-ready Java 21, Maven, and Spring Boot 3.4+ Food Delivery Tracker featuring @ControllerAdvice RFC 7807 error handling, correlation IDs, validated configuration, 35,000-record indexing, JUnit 5/MockMvc tests, and an interactive API workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
